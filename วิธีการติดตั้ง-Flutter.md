@@ -1,3 +1,5 @@
+# [Install](https://flutter.dev/docs/get-started/install)
+
 # Get the Flutter SDK
 
 ### Install Flutter using snapd
